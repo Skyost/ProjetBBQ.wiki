@@ -1,0 +1,14 @@
+# Menu
+
+[**Installation**](https://github.com/Skyost/ProjetBBQ/wiki/Installation)
+* [Partie élève](https://github.com/Skyost/ProjetBBQ/wiki/Installation#partie-%C3%A9l%C3%A8ve)
+* [Partie prof](https://github.com/Skyost/ProjetBBQ/wiki/Installation#partie-professeur)
+
+[**Configuration**](https://github.com/Skyost/ProjetBBQ/wiki/Configuration)
+* [Partie élève](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-%C3%A9l%C3%A8ve)
+* [Partie prof](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-professeur)
+
+[**La communication**](https://github.com/Skyost/ProjetBBQ/wiki/La-communication)
+* [Communication entre les parties professeur et élève de ProjetBBQ](https://github.com/Skyost/ProjetBBQ/wiki/La-communication#communication-entre-les-parties-professeur-et-%C3%A9l%C3%A8ve-de-projetbbq)
+* [Plus en détail](https://github.com/Skyost/ProjetBBQ/wiki/La-communication#plus-en-d%C3%A9tail)
+* [La réponse](https://github.com/Skyost/ProjetBBQ/wiki/La-communication#la-r%C3%A9ponse)
