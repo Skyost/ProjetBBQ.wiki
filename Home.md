@@ -1,0 +1,11 @@
+# Bienvenue sur le wiki de ProjetBBQ !
+ProjetBBQ est un projet développé en ISN permettant la surveillance de PCs sur le réseau. Il se décompose en deux parties :
+
+## Partie professeur
+La **partie professeur** (ou **partie surveillant** voir **partie client**) est le logiciel qui va se connecter aux logiciels élèves et y envoyer différentes requêtes (demande d'une miniature, d'une capture d'écran, ...).
+
+### Captures d'écran
+_À ajouter..._
+
+## Partie élève
+La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâche de fond qui va traiter les requêtes lancés par les logiciels clients.
