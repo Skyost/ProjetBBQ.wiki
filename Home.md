@@ -9,3 +9,8 @@ _À ajouter..._
 
 ## Partie élève
 La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâche de fond qui va traiter les requêtes lancés par les logiciels clients.
+
+## Fonctionnalités
+* Surveillance de plusieurs PCs à la fois via l'interface principale.
+* Envoi de message à un PC.
+* Autres commandes tels que l'extinction du poste élève, le redémarrage, ...
