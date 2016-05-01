@@ -1,7 +1,24 @@
 # Configuration
 
-## Partie élève
-_À faire..._
-
 ## Partie professeur
-_À faire..._
+Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable. Il respecte la norme XML (http://www.commentcamarche.net/contents/1334-structure-d-un-document-xml). Plusieurs options sont disponibles :
+* "room-directory" : Le dossier où seront stockées les différentes salles (voir documentation sur les XML des salles ci-dessous).
+* "uuid" : L'UUID du logiciel admin.
+* "add-sample" : Si passée à true, le logiciel va créer automatiquement une salle d'exemple dans le dossier défini par "room-directory".
+* "refresh-interval" : Intervalle de rafraîchissement des miniatures. Plus il est petit, plus les miniatures se rafraîchiront vite, mais plus de requêtes seront envoyées.
+* "time-out" : La limite de temps à partir de laquelle on abandonne la requête si aucune réponse n'est renvoyée.
+
+## Configuration d'une salle
+Les fichiers de salle sont à ajouter dans le dossier "room-directory" et doivent eux aussi respecter la norme XML. Plusieurs options sont là aussi disponibles :
+* "name" : Le nom de la salle.
+* "computers" : Les ordinateurs ("name" correspond au nom de l'ordinateur, "ip" à son IP et "port" au port de connexion).
+
+Pour avoir un exemple, passez la valeur de "add-sample" dans le fichier de configuration de la partie admin sur _true_.
+
+## Partie élève
+Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable.
+* "ip" : L'IP auquel le logiciel prof pourra se connecter.
+* "port" : Le port de connexion écouté par le logiciel élève.
+* "time-out" : Voir la description de la partie élève.
+* "uuids" : La liste des UUIDs autorisés.
+* "image-type" : Le type de l'image qui sera renvoyé au logiciel professeur et qui sera affiché (à adapter en fonction qualité/taille que vous souhaitez) à choisir à partir de cette liste : JPG, BMP, WBMP et PNG.
