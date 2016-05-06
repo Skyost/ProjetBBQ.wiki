@@ -18,6 +18,7 @@ Pour avoir un exemple, passez la valeur de "add-sample" dans le fichier de confi
 ## Partie élève
 Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable.
 * "ip" : L'IP auquel le logiciel prof pourra se connecter.
+* "backlog" : Le nombre de clients pouvant se connecter en simultané (documentation sur [backlog](http://www.coderanch.com/t/206601/sockets/java/serversocket-backlog) en java).
 * "port" : Le port de connexion écouté par le logiciel élève.
 * "time-out" : Voir la description de la partie élève.
 * "uuids" : La liste des UUIDs autorisés.
