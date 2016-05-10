@@ -12,6 +12,6 @@ La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâch
 
 ## Fonctionnalités
 * Surveillance de plusieurs PCs à la fois via l'interface principale.
-* Envoi de message à un PC.
+* Envoi de message à un PC (avec pourquoi pas une réponse envoyée au professeur).
 * Autres commandes tels que l'extinction du poste élève, le redémarrage, ...
 * À venir : "[Lock screen](http://stackoverflow.com/questions/28383111/creating-a-lock-screen-on-my-application)" sur un ou plusieurs ordinateurs, taille des miniatures configurables et commandes sur tous les ordinateurs tels que les messages, l'extinction, ...
