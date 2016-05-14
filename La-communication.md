@@ -10,18 +10,18 @@ La requête envoyée est une chaîne de caractères de syntaxe suivante "(index 
 
 _L'UUID est nécessaire pour des raisons de sécurité, en effet, si n'importe quel logiciel admin pouvait demander des captures d'écran ou envoyer un message, cela poserait des problèmes de confidentialité !_
 
-Exemples de requêtes :
-* "0 5f8c-eda7-4e16-b8fe-10045d0d82e2" - Demande d'une miniature. L'UUID du client est ici "5f8c-eda7-4e16-b8fe-10045d0d82e2".
-* "1 5f8c-eda7-4e16-b8fe-10045d0d82e2" - Demande d'une capture d'écran.
-* "2 5f8c-eda7-4e16-b8fe-10045d0d82e2 Bonjour !" - Envoie du message "Bonjour !".
+<u>Exemples de requêtes :</u>
+* "**0 5f8c-eda7-4e16-b8fe-10045d0d82e2**" - Demande d'une miniature. L'UUID du client est ici "5f8c-eda7-4e16-b8fe-10045d0d82e2".
+* "**1 5f8c-eda7-4e16-b8fe-10045d0d82e2**" - Demande d'une capture d'écran.
+* "**2 5f8c-eda7-4e16-b8fe-10045d0d82e2 Bonjour !**" - Envoie du message "Bonjour !".
 
 ![Communication réseau dans ProjetBBQ (détaillé)](https://drive.google.com/uc?export=view&id=0B1tKTRt_lZ9GLWZkOUlXcUdhU00)
 
 ## La réponse
-Une réponse est envoyée par le logiciel élève de la forme "(réponse) (message) (utilisateur) (date)". La réponse est soit 1 (il y a une erreur), soit 0 (il n'y a pas d'erreur). Le message est une chaîne de caractères variable. Il y a toujours le nom d'utilisateur (espaces éventuels remplacés par des tirets) et la date en millisecondes.
+Une réponse est envoyée par le logiciel élève de la forme "(réponse) (message) (utilisateur) (date)". La réponse est soit **1** (il y a une erreur), soit **0** (il n'y a pas d'erreur). Le message est une chaîne de caractères variable. Il y a toujours le nom d'utilisateur (espaces éventuels remplacés par des tirets) et la date en millisecondes.
 
-Exemples de réponses :
-* "0 User 1463236547849" - Pas d'erreur. Pas de message. Si on a demandé une image (miniature ou capture d'écran), elle est envoyée à la suite de ce message. "User" est le nom d'utilisateur et "1463236547849" la date de réponse.
-* "1 Non autorisé User 1463236547849" - L'UUID envoyé est peut-être non autorisé.
+<u>Exemples de réponses :</u>
+* "**0 User 1463236547849**" - Pas d'erreur. Pas de message. Si on a demandé une image (miniature ou capture d'écran), elle est envoyée à la suite de ce message. "User" est le nom d'utilisateur et "1463236547849" la date de réponse.
+* "**1 Non autorisé User 1463236547849**" - L'UUID envoyé est peut-être non autorisé.
 
 La réponse est ensuite traitée par le client qui gère l'affichage des différentes réponses.
