@@ -1,5 +1,5 @@
 # <img src="https://raw.githubusercontent.com/Skyost/ProjetBBQ/prof/src/fr/isn/bbq/prof/res/app_icon.png" alt="Icône" width="40"/> Bienvenue sur le wiki de Projet BBQ !
-ProjetBBQ est un projet développé en ISN permettant la surveillance de PCs sur le réseau. Il se décompose en deux parties :
+Projet BBQ est un projet développé en ISN permettant la surveillance de PCs sur le réseau. Il se décompose en deux parties :
 
 ## Partie professeur
 La **partie professeur** (ou **partie surveillant** voir **partie client**) est le logiciel qui va se connecter aux logiciels élèves et y envoyer différentes requêtes (demande d'une miniature, d'une capture d'écran, ...).
