@@ -9,7 +9,7 @@ La **partie professeur** (ou **partie surveillant** voir **partie client**) est 
 ![Capture 2](https://drive.google.com/uc?export=view&id=0B1tKTRt_lZ9GUnh5My02WnpNS1k)
 
 ## Partie élève
-La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâche de fond qui va traiter les requêtes lancés par les logiciels clients.
+La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâche de fond qui va traiter les requêtes lancées par les logiciels clients.
 
 ## Fonctionnalités
 * Surveillance de plusieurs PCs à la fois via l'interface principale.
