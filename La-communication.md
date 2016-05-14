@@ -24,4 +24,4 @@ Une réponse est envoyée par le logiciel élève de la forme "(réponse) (messa
 * "**0 User 1463236547849**" - Pas d'erreur. Pas de message. Si on a demandé une image (miniature ou capture d'écran), elle est envoyée à la suite de ce message. "User" est le nom d'utilisateur et "1463236547849" la date de réponse.
 * "**1 Non autorisé User 1463236547849**" - L'UUID envoyé est peut-être non autorisé.
 
-La réponse est ensuite traitée par le client qui gère l'affichage des différentes réponses.
+La réponse est ensuite traitée par le client qui gère son affichage.
