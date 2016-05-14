@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/Skyost/ProjetBBQ/prof/src/fr/isn/bbq/prof/res/app_icon.png" alt="Icône" width="40"/> Bienvenue sur le wiki de ProjetBBQ !
+# <img src="https://raw.githubusercontent.com/Skyost/ProjetBBQ/prof/src/fr/isn/bbq/prof/res/app_icon.png" alt="Icône" width="40"/> Bienvenue sur le wiki de Projet BBQ !
 ProjetBBQ est un projet développé en ISN permettant la surveillance de PCs sur le réseau. Il se décompose en deux parties :
 
 ## Partie professeur
