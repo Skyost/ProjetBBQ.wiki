@@ -1,4 +1,5 @@
 # Menu
+[**Accueil**](https://github.com/Skyost/ProjetBBQ/wiki)
 
 [**Installation**](https://github.com/Skyost/ProjetBBQ/wiki/Installation)
 * [Partie élève](https://github.com/Skyost/ProjetBBQ/wiki/Installation#partie-%C3%A9l%C3%A8ve)
