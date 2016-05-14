@@ -18,10 +18,10 @@ Exemples de requêtes :
 ![Communication réseau dans ProjetBBQ (détaillé)](https://drive.google.com/uc?export=view&id=0B1tKTRt_lZ9GLWZkOUlXcUdhU00)
 
 ## La réponse
-Une réponse est envoyée par le logiciel élève de la forme "(réponse) (message)". La réponse est soit 1 (il y a une erreur), soit 0 (il n'y a pas d'erreur). Le message est une chaîne de caractères variable.
+Une réponse est envoyée par le logiciel élève de la forme "(réponse) (message) (utilisateur) (date)". La réponse est soit 1 (il y a une erreur), soit 0 (il n'y a pas d'erreur). Le message est une chaîne de caractères variable. Il y a toujours le nom d'utilisateur (espaces éventuels remplacés par des tirets) et la date en millisecondes.
 
 Exemples de réponses :
-* "0" - Pas d'erreur. Pas de message. Si on a demandé une image (miniature ou capture d'écran), elle est envoyée à la suite de ce message.
-* "1 Non autorisé" - L'UUID envoyé est peut-être non autorisé.
+* "0 User 1463236547849" - Pas d'erreur. Pas de message. Si on a demandé une image (miniature ou capture d'écran), elle est envoyée à la suite de ce message. "User" est le nom d'utilisateur et "1463236547849" la date de réponse.
+* "1 Non autorisé User 1463236547849" - L'UUID envoyé est peut-être non autorisé.
 
 La réponse est ensuite traitée par le client qui gère l'affichage des différentes réponses.
