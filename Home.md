@@ -5,7 +5,8 @@ ProjetBBQ est un projet développé en ISN permettant la surveillance de PCs sur
 La **partie professeur** (ou **partie surveillant** voir **partie client**) est le logiciel qui va se connecter aux logiciels élèves et y envoyer différentes requêtes (demande d'une miniature, d'une capture d'écran, ...).
 
 ### Captures d'écran
-_À ajouter..._
+![Capture 1](https://drive.google.com/uc?export=view&id=0B1tKTRt_lZ9GRE5nRkNialZJR3M)
+![Capture 2](https://drive.google.com/uc?export=view&id=0B1tKTRt_lZ9GUnh5My02WnpNS1k)
 
 ## Partie élève
 La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâche de fond qui va traiter les requêtes lancés par les logiciels clients.
@@ -14,4 +15,4 @@ La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâch
 * Surveillance de plusieurs PCs à la fois via l'interface principale.
 * Envoi de message à un PC (avec pourquoi pas une réponse envoyée au professeur).
 * Autres commandes tels que l'extinction du poste élève, le redémarrage, ...
-* À venir : "[Lock screen](http://stackoverflow.com/questions/28383111/creating-a-lock-screen-on-my-application)" sur un ou plusieurs ordinateurs, taille des miniatures configurables et commandes sur tous les ordinateurs tels que les messages, l'extinction, support du multi-screen, ...
+* Possibilité de bloquer et de débloquer l'écran d'un poste élève.
