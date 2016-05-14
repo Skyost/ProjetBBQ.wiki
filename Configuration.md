@@ -10,7 +10,7 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**thumbnail**" : Configuration des miniatures envoyées ("**height**" : hauteur de la miniature en pixels et "**width**" : largeur de la miniature en pixels; plus ces valeurs sont grandes plus l'envoi prendra du temps).
 
 ## Configuration d'une salle
-Les fichiers de salle sont à ajouter dans le dossier "room-directory" et doivent eux aussi respecter la norme XML. Plusieurs options sont là aussi disponibles :
+Les fichiers de salle sont à ajouter dans le dossier "**room-directory**" et doivent eux aussi respecter la norme XML. Ils doivent avoir l'extension _.xml_. Plusieurs options sont là aussi disponibles :
 * "**name**" : Le nom de la salle.
 * "**computers**" : Les ordinateurs ("**name**" correspond au nom de l'ordinateur, "**ip**" à son IP et "**port**" au port de connexion).
 
