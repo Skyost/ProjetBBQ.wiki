@@ -7,6 +7,7 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**add-sample**" : Si passée à true, le logiciel va créer automatiquement une salle d'exemple dans le dossier défini par "room-directory".
 * "**refresh-interval**" : Intervalle de rafraîchissement des miniatures. Plus il est petit, plus les miniatures se rafraîchiront vite, mais plus de requêtes seront envoyées.
 * "**time-out**" : La limite de temps à partir de laquelle on abandonne la requête si aucune réponse n'est renvoyée.
+* "**thumbnail**" : Configuration des miniatures envoyées ("**height**" : hauteur de la miniature en pixels et "**width**" : largeur de la miniature en pixels; plus ces valeurs sont grandes plus l'envoi prendra du temps).
 
 ## Configuration d'une salle
 Les fichiers de salle sont à ajouter dans le dossier "room-directory" et doivent eux aussi respecter la norme XML. Plusieurs options sont là aussi disponibles :
@@ -23,3 +24,4 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**time-out**" : Voir la description de la partie élève.
 * "**uuids**" : La liste des UUIDs autorisés.
 * "**image-type**" : Le type de l'image qui sera renvoyé au logiciel professeur et qui sera affiché (à adapter en fonction qualité/taille que vous souhaitez) à choisir à partir de cette liste : JPG, BMP, WBMP et PNG.
+* "**thumbnail**" : Permet de configurer les miniatures affichées (voir paramètres dans la partie élève).
