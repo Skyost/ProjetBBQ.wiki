@@ -1,4 +1,5 @@
 # Configuration
+Veuillez ne pas modifier les fichiers de configuration pendant que les logiciels correspondants sont démarrés ou en cours d'utilisation.
 
 ## Partie professeur
 Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable. Il respecte la norme XML (http://www.commentcamarche.net/contents/1334-structure-d-un-document-xml). Plusieurs options sont disponibles :
