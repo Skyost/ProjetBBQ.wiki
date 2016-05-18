@@ -8,7 +8,7 @@ Le logiciel élève arrive avec un installateur. Il suffit d'y sélectionner les
 
 Une fois le logiciel installé, il faut le démarrer une première fois. Celui-ci se fermera automatiquement mais aura créé un fichier XML qu'il faut maintenant configurer (voir documentation [ici](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-%C3%A9l%C3%A8ve)).
 
-Lorsque le logiciel est configuré, il suffit de le démarrer. Si aucune erreur ne s'affiche, le logiciel est donc bien configuré. Il est préférable de redémarrer l'ordinateur.
+Lorsque le logiciel est configuré, il suffit de le démarrer. Si aucune erreur ne s'affiche, le logiciel est donc bien configuré. Il est préférable de redémarrer l'ordinateur si vous avez utilisé l'installateur.
 
 ## Partie professeur
 Le logiciel professeur ne vient lui sans aucun installateur. En le démarrant pour la première fois, le logiciel affichera une erreur et se fermera. Il faut pour cela le configurer (voir documentation [ici](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-professeur)) et surtout ajouter des salles dans le dossier correspondant (voir comment configurer une salle [ici](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#configuration-dune-salle)).
