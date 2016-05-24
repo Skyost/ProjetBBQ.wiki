@@ -15,4 +15,7 @@
 * [Plus en détail](https://github.com/Skyost/ProjetBBQ/wiki/La-communication#plus-en-d%C3%A9tail)
 * [La réponse](https://github.com/Skyost/ProjetBBQ/wiki/La-communication#la-r%C3%A9ponse)
 
-[**Soumettre un bug, une idée d'amélioration, ...**](https://github.com/Skyost/ProjetBBQ/issues)
+**Autres**
+* FAQ
+* Description des différentes classes
+* [**Soumettre un bug, une idée d'amélioration, ...**](https://github.com/Skyost/ProjetBBQ/issues)
