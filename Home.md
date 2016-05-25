@@ -16,3 +16,6 @@ La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâch
 * Envoi de message à un PC (avec pourquoi pas une réponse envoyée au professeur).
 * Autres commandes tels que l'extinction du poste élève, le redémarrage, ...
 * Possibilité de bloquer et de débloquer l'écran d'un poste élève.
+
+## Téléchargements
+Les logiciels sont disponibles [ici](https://github.com/Skyost/ProjetBBQ/releases).
