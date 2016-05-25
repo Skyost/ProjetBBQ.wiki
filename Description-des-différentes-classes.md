@@ -36,3 +36,9 @@
 | fr.isn.bbq.eleve.utils  | ServerUtils    | Classe permettant d'effectuer divers actions pour le serveur et le client. |
 | fr.isn.bbq.eleve.utils  | Utils          | Contient les codes utilisés (uniquement des méthodes) pour divers actions. |
 | fr.isn.bbq.eleve.utils  | XMLSettings    | Interface contenant des méthodes liées aux fichiers XML.                   |
+
+**Autres classes :**
+
+| Package              | Classe         | Description                                                                |
+|----------------------|----------------|----------------------------------------------------------------------------|
+| fr.isn.bqq.killeleve | KillEleve ([source](https://gist.github.com/Skyost/a90d9337394c2ed768c2a5dd7e7883fc))       | Classe permettant de tuer le processus du logiciel élève afin d'en éditer la configuration.                          |
