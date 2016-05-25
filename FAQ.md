@@ -9,3 +9,6 @@ Il faut configurer votre XML avec une IP valide et un port valide. Si ceux-ci ne
 
 **L'édition de la configuration de ProjetBBQ Élève n'est pas prise en compte. Que dois-je faire ?**     
 ProjetBBQ Élève est peut-être démarré. Dans ce cas, exécutez le fichier "KillProjetBBQEleve.exe" (contenu dans le dossier du programme téléchargé) pour tuer la tâche et recommencez à éditer la configuration.
+
+**Aucun fichier de configuration n'est créé et le logiciel affiche une erreur. Que dois-je faire ?**
+Veuillez vérifier que le logiciel a bien les droits d'écriture dans le répertoire où il est placé. Sinon : clic doit → exécuter en tant qu'administrateur.
