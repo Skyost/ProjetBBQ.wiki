@@ -17,5 +17,5 @@
 
 **Autres**
 * FAQ
-* [**Description des différentes classes**](https://github.com/Skyost/ProjetBBQ/wiki/Description-des-diff%C3%A9rentes-classes)
-* [**Soumettre un bug, une idée d'amélioration, ...**](https://github.com/Skyost/ProjetBBQ/issues)
+* [Description des différentes classes](https://github.com/Skyost/ProjetBBQ/wiki/Description-des-diff%C3%A9rentes-classes)
+* [Soumettre un bug, une idée d'amélioration, ...](https://github.com/Skyost/ProjetBBQ/issues)
