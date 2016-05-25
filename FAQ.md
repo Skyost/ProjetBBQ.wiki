@@ -1,0 +1,11 @@
+# Foire aux questions
+Voici une liste des questions récemment posées. Vous pouvez en ajouter avec leur méthode de résolution [ici](https://github.com/Skyost/ProjetBBQ/wiki/FAQ/_edit).
+
+**J'ai une erreur au lancement de ProjetBBQ Professeur ("Pas de salle valide ajoutée. Veuillez consulter l'aide en ligne.") ! Que dois-je faire ?**    
+Le message parle de lui-même : vous devez ajouter une salle qui soit valide. Si vous le souhaitez, vous pouvez passer [l'option "**add-sample**"](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-professeur) sur _true_ pour avoir un exemple.
+
+**ProjetBBQ Élève se ferme au lancement en indiquant qu'il faut configurer les paramètres XML. Que dois-je faire ?**   
+Il faut configurer votre XML avec une IP valide et un port valide. Si ceux-ci ne sont pas valides une erreur s'affichera. Pour plus d'informations sur le fichier de configuration, cliquez [ici](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-%C3%A9l%C3%A8ve).
+
+**L'édition de la configuration de ProjetBBQ Élève n'est pas prise en compte. Que dois-je faire ?**     
+ProjetBBQ Élève est peut-être démarré. Dans ce cas, exécutez le fichier "KillProjetBBQEleve.exe" (contenu dans le dossier du programme téléchargé) pour tuer la tâche et recommencez à éditer la configuration.
