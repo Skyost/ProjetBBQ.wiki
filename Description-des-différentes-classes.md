@@ -1,3 +1,5 @@
+# Description des différentes classes
+
 **Voici la liste des classes du logiciel professeur et leur description :**
 
 | Package         | Classe        | Description                                                                         |
