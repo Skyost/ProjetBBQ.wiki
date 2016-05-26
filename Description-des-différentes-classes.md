@@ -41,4 +41,4 @@
 
 | Package              | Classe         | Description                                                                |
 |----------------------|----------------|----------------------------------------------------------------------------|
-| fr.isn.bqq.killeleve | KillEleve ([source](https://gist.github.com/Skyost/a90d9337394c2ed768c2a5dd7e7883fc))       | Classe permettant de tuer le processus du logiciel élève afin d'en éditer la configuration.                          |
+| fr.isn.bqq.killeleve | KillEleve      | Classe permettant de tuer le processus du logiciel élève afin d'en éditer la configuration.                          |
