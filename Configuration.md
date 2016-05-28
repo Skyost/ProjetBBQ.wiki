@@ -9,6 +9,9 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**refresh-interval**" : Intervalle de rafraîchissement des miniatures. Plus il est petit, plus les miniatures se rafraîchiront vite, mais plus de requêtes seront envoyées.
 * "**time-out**" : La limite de temps à partir de laquelle on abandonne la requête si aucune réponse n'est renvoyée.
 * "**thumbnail**" : Configuration des miniatures envoyées ("**height**" : hauteur de la miniature en pixels et "**width**" : largeur de la miniature en pixels; plus ces valeurs sont grandes plus l'envoi prendra du temps).
+* "**default-messages**" : La liste des messages pré-définis à envoyer au logiciel élève.
+
+[Exemple de fichier de configuration](https://gist.github.com/Skyost/05f07f8c455a38318580077d552c0b2f#file-settings-prof-xml).
 
 ## Configuration d'une salle
 Les fichiers de salle sont à ajouter dans le dossier "**room-directory**" et doivent eux aussi respecter la norme XML. Ils doivent avoir l'extension _.xml_. Plusieurs options sont là aussi disponibles :
@@ -16,6 +19,8 @@ Les fichiers de salle sont à ajouter dans le dossier "**room-directory**" et do
 * "**computers**" : Les ordinateurs ("**name**" correspond au nom de l'ordinateur, "**ip**" à son IP et "**port**" au port de connexion).
 
 Pour avoir un exemple, passez la valeur de "add-sample" dans le fichier de configuration de la partie admin sur _true_.
+
+[Exemple de fichier de salle](https://gist.github.com/Skyost/05f07f8c455a38318580077d552c0b2f#file-room-xml).
 
 ## Partie élève
 Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable.
@@ -26,3 +31,5 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**uuids**" : La liste des UUIDs autorisés.
 * "**image-type**" : Le type de l'image qui sera renvoyé au logiciel professeur et qui sera affiché (à adapter en fonction qualité/taille que vous souhaitez) à choisir à partir de cette liste : JPG, BMP, WBMP et PNG.
 * "**thumbnail**" : Permet de configurer les miniatures affichées (voir paramètres dans la partie élève).
+
+[Exemple de fichier de configuration](https://gist.github.com/Skyost/05f07f8c455a38318580077d552c0b2f#file-settings-eleve-xml).
