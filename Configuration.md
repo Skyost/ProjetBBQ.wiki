@@ -9,7 +9,7 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**refresh-interval**" : Intervalle de rafraîchissement des miniatures. Plus il est petit, plus les miniatures se rafraîchiront vite, mais plus de requêtes seront envoyées.
 * "**time-out**" : La limite de temps à partir de laquelle on abandonne la requête si aucune réponse n'est renvoyée.
 * "**thumbnail**" : Configuration des miniatures envoyées ("**height**" : hauteur de la miniature en pixels et "**width**" : largeur de la miniature en pixels; plus ces valeurs sont grandes plus l'envoi prendra du temps).
-* "**default-messages**" : La liste des messages pré-définis à envoyer au logiciel élève.
+* "**default-messages**" : La liste des messages pré-définis à envoyer au logiciel élève (on rappelle que les messages supportent les [tags HTML 3](https://www.w3.org/TR/REC-html32.html)).
 
 [Exemple de fichier de configuration](https://gist.github.com/Skyost/05f07f8c455a38318580077d552c0b2f#file-settings-prof-xml).
 
