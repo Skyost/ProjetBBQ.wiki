@@ -6,7 +6,7 @@ Tout d'abord, commencez par télécharger la dernière version disponible [ici](
 ## Partie élève
 Le logiciel élève est fourni avec un installateur. Il suffit d'y sélectionner les différentes options qui y sont proposées (démarrage ou non avec Windows, chemin vers l’exécutable, ...).
 
-Une fois le logiciel installé, il faut maintenant le configurer. Les paramètres se situent dans le fichier "settings.xml" qui est dans le répertoire d'installation (voir documentation [ici](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-%C3%A9l%C3%A8ve)).
+Une fois le logiciel installé, il faut maintenant le configurer. Les paramètres se situent dans le fichier _"settings.xml"_ qui est dans le répertoire d'installation (voir documentation [ici](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-%C3%A9l%C3%A8ve)).
 
 Lorsque le logiciel est configuré, il suffit de le démarrer. Si aucune erreur ne s'affiche, le logiciel est donc bien configuré. Il est préférable de redémarrer l'ordinateur si vous avez utilisé l'installateur.
 
