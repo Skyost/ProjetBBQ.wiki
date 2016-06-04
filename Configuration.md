@@ -4,7 +4,7 @@ Veuillez ne pas modifier les fichiers de configuration pendant que les logiciels
 ## Partie professeur
 Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable. Il respecte la norme XML (http://www.commentcamarche.net/contents/1334-structure-d-un-document-xml). Plusieurs options sont disponibles :
 * "**room-directory**" : Le dossier où seront stockées les différentes salles (voir documentation sur les XML des salles ci-dessous).
-* "**uuid**" : L'identifiant unique de ce logiciel professeur. À rentrer dans la balise **uuids** du logiciel élève auquel vous souhaitez vous connecter.
+* "**uuid**" : L'identifiant unique de ce logiciel professeur. À rentrer dans la balise "**uuids**" du logiciel élève auquel vous souhaitez vous connecter.
 * "**add-sample**" : Si passée à true, le logiciel va créer automatiquement une salle d'exemple dans le dossier défini par "room-directory".
 * "**refresh-interval**" : Intervalle de rafraîchissement des miniatures. Plus il est petit, plus les miniatures se rafraîchiront vite, mais plus de requêtes seront envoyées.
 * "**time-out**" : La limite de temps à partir de laquelle on abandonne la requête si aucune réponse n'est renvoyée.
@@ -18,7 +18,7 @@ Les fichiers de salle sont à ajouter dans le dossier "**room-directory**" et do
 * "**name**" : Le nom de la salle.
 * "**computers**" : Les ordinateurs ("**name**" correspond au nom de l'ordinateur, "**ip**" à son IP et "**port**" au port de connexion).
 
-Pour avoir un exemple, passez la valeur de "add-sample" dans le fichier de configuration de la partie admin sur _true_.
+Pour avoir un exemple, passez la valeur de "**add-sample**" dans le fichier de configuration de la partie admin sur _true_.
 
 [Exemple de fichier de salle](https://gist.github.com/Skyost/05f07f8c455a38318580077d552c0b2f#file-room-xml).
 
