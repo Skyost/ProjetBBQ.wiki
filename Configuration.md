@@ -4,7 +4,7 @@ Veuillez ne pas modifier les fichiers de configuration pendant que les logiciels
 ## Partie professeur
 Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable. Il respecte la norme XML (http://www.commentcamarche.net/contents/1334-structure-d-un-document-xml). Plusieurs options sont disponibles :
 * "**room-directory**" : Le dossier où seront stockées les différentes salles (voir documentation sur les XML des salles ci-dessous).
-* "**uuid**" : L'UUID du logiciel admin.
+* "**uuid**" : L'identifiant unique de ce logiciel professeur. À rentrer dans la balise **uuids** du logiciel élève auquel vous souhaitez vous connecter.
 * "**add-sample**" : Si passée à true, le logiciel va créer automatiquement une salle d'exemple dans le dossier défini par "room-directory".
 * "**refresh-interval**" : Intervalle de rafraîchissement des miniatures. Plus il est petit, plus les miniatures se rafraîchiront vite, mais plus de requêtes seront envoyées.
 * "**time-out**" : La limite de temps à partir de laquelle on abandonne la requête si aucune réponse n'est renvoyée.
@@ -28,7 +28,8 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**backlog**" : Le nombre de clients pouvant se connecter en simultané (documentation sur [backlog](http://www.coderanch.com/t/206601/sockets/java/serversocket-backlog) en java).
 * "**port**" : Le port de connexion écouté par le logiciel élève.
 * "**time-out**" : Voir la description de la partie élève.
-* "**uuids**" : La liste des UUIDs autorisés.
+* "**show-tray-icon**" : Si vous souhaitez qu'une icône soit affichée dans la barre d'outils.
+* "**uuids**" : Mettez ici tous les UUIDs des logiciels professeurs dont vous souhaitez autoriser la connexion.
 * "**image-type**" : Le type de l'image qui sera renvoyé au logiciel professeur et qui sera affiché (à adapter en fonction qualité/taille que vous souhaitez) à choisir à partir de cette liste : JPG, BMP, WBMP et PNG.
 * "**thumbnail**" : Permet de configurer les miniatures affichées (voir paramètres dans la partie élève).
 
