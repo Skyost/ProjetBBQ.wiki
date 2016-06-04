@@ -12,3 +12,6 @@ ProjetBBQ Élève est peut-être démarré. Dans ce cas, exécutez le fichier "K
 
 **Aucun fichier de configuration n'est créé et le logiciel affiche une erreur. Que dois-je faire ?**
 Veuillez vérifier que le logiciel a bien les droits d'écriture dans le répertoire où il est placé. Sinon : clic doit → exécuter en tant qu'administrateur.
+
+**L'ordinateur distant reste non joignable ([cette image](https://raw.githubusercontent.com/Skyost/ProjetBBQ/prof/src/fr/isn/bbq/prof/res/thumbnails/thumbnail_error.png) est affichée en miniature). Que dois-je faire ?**
+Assurez vous que l'UUID de votre logiciel professeur est bien autorisé par le logiciel élève. Si vous avez déjà effectué cette vérification, assurez vous que l'IP est le port de connexion sont bien valides.
