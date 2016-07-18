@@ -1,6 +1,7 @@
 # Description des différentes classes
 
-**Voici la liste des classes du logiciel professeur et leur description :**
+**Voici la liste des classes du logiciel professeur et leur description :**     
+_Des répertoires "libs" peuvent être présents et contiennent des librairies nécessaires au fonctionnement des logiciels respectifs !_
 
 | Package         | Classe        | Description                                                                         |
 |-----------------|---------------|-------------------------------------------------------------------------------------|
