@@ -13,7 +13,8 @@
 | fr.isn.bbq.prof.frames | ComputerFrame | Fenêtre permettant d'afficher la capture d'écran d'un ordinateur et d'y effectuer des actions.                                                                                                  |
 | fr.isn.bbq.prof.frames | MainFrame | Fenêtre principale du programme.                                                 |
 | fr.isn.bqq.prof.tabs | RoomPane | Panels spécifiques à chaque salle de classe ajoutés dans la fenêtre principale du programme.                                                                                                              |
-| fr.isn.bbq.prof.res | | Les fichiers de ressources (icônes, images, ...) nécessaires au fonctionnement du programme.  |
+| fr.isn.bbq.prof.res | | Les fichiers de ressources (icônes, images, langues, ...) nécessaires au fonctionnement du programme.            |
+| fr.isn.bbq.prof.res.lang | | Dossier contenant les fichiers de langue (_xx_.lang) ou _xx_ est le "code" de la langue (_fr_, _en_, ...). Il est possible d'ajouter des langues à l'application en créant un fichier dont le nom respecte le format _code.lang_ et dont le contenu respecte le format d'un [fichier de propriétés](https://www.mkyong.com/java/java-properties-file-examples/) (exemple [ici](https://github.com/Skyost/ProjetBBQ/blob/prof/src/fr/isn/bbq/prof/res/lang/fr.lang)).                                  |
 | fr.isn.bbq.prof.tasks | Client | Classe permettant d'envoyer des requêtes au différents logiciels élèves.             |
 | fr.isn.bbq.prof.utils | GithubUpdater | Classe permettant de vérifier si des mises à jour sont disponibles.           |
 | fr.isn.bbq.prof.utils | Request | Classe permettant de créer des requêtes qui seront envoyées vers les logiciels élèves.
