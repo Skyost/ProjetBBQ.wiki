@@ -15,3 +15,17 @@ Veuillez vérifier que le logiciel a bien les droits d'écriture dans le répert
 
 **L'ordinateur distant reste non joignable ([cette image](https://raw.githubusercontent.com/Skyost/ProjetBBQ/prof/src/fr/isn/bbq/prof/res/thumbnails/thumbnail_error.png) est affichée en miniature). Que dois-je faire ?**     
 Assurez vous que l'UUID de votre logiciel professeur est bien autorisé par le logiciel élève. Si vous avez déjà effectué cette vérification, assurez vous que l'IP est le port de connexion sont bien valides.
+
+**Je suis développeur, comment puis-je importer le code source d'un des logiciels (professeur, élève ou l'utilitaire KillEleve) dans eclipse ?**
+_On considérera ici qu'eclipse est en anglais._
+
+1. Ouvrez eclipse, puis barre de menu _File_ et item _Import..._.
+2. Ensuite, liste déroulante _Git_ puis cliquez sur l'item _Projects from Git.
+3. Sélectionnez _Clone URI_.
+4. Rentrez l'URI (_https://github.com/Skyost/ProjetBBQ.git_).
+5. Dans _Branches_, sélectionnez le logiciel de votre choix (_eleve_ → logiciel élève, _prof_ → logiciel professeur, _killeleve_ → utilitaire KillEleve). **Attention à n'en sélectionner qu'un !**
+6. Dans _Directory_, créez de préférence un dossier dans votre workspace.
+7. Cochez _Import using the New Projet wizard_.
+8. Après, liste déroulante _Java_ puis cliquez sur l'item _Java Project_.
+9. Donnez un nom au projet, décochez _Use default location_ et sélectionnez le répertoire donné à l'étape 6.
+10. Fini !
