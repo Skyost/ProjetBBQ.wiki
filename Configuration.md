@@ -10,6 +10,7 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**time-out**" : La limite de temps à partir de laquelle on abandonne la requête si aucune réponse n'est renvoyée.
 * "**thumbnail**" : Configuration des miniatures envoyées ("**height**" : hauteur de la miniature en pixels et "**width**" : largeur de la miniature en pixels; plus ces valeurs sont grandes plus l'envoi prendra du temps).
 * "**default-messages**" : La liste des messages pré-définis à envoyer au logiciel élève (on rappelle que les messages supportent les [tags HTML 3](https://www.w3.org/TR/REC-html32.html)).
+* "**custom-language**" : Changer la langue du logiciel. Pour l'instant, seul "fr" est disponible.
 
 [Exemple de fichier de configuration](https://gist.github.com/Skyost/05f07f8c455a38318580077d552c0b2f#file-settings-prof-xml).
 
@@ -32,5 +33,6 @@ Le fichier de configuration s'appelle "settings.xml" et se situe dans le même r
 * "**uuids**" : Mettez ici tous les UUIDs des logiciels professeurs dont vous souhaitez autoriser la connexion.
 * "**image-type**" : Le type de l'image qui sera renvoyé au logiciel professeur et qui sera affiché (à adapter en fonction qualité/taille que vous souhaitez) à choisir à partir de cette liste : JPG, BMP, WBMP et PNG.
 * "**thumbnail**" : Permet de configurer les miniatures affichées (voir paramètres dans la partie élève).
+* "**custom-language**" : Changer la langue du logiciel. Pour l'instant, seul "fr" est disponible.
 
 [Exemple de fichier de configuration](https://gist.github.com/Skyost/05f07f8c455a38318580077d552c0b2f#file-settings-eleve-xml).
