@@ -18,4 +18,4 @@ La **partie élève** (ou **partie serveur**) est le logiciel exécuté en tâch
 * Possibilité de bloquer et de débloquer l'écran d'un poste élève.
 
 ## Téléchargements
-Les logiciels sont disponibles [ici](https://github.com/Skyost/ProjetBBQ/releases).
+Les logiciels sont disponibles [ici](https://github.com/Skyost/ProjetBBQ/releases). Vous pouvez télécharger [le code source du logiciel professeur](https://github.com/Skyost/ProjetBBQ/archive/prof.zip), [celui du logiciel élève](https://github.com/Skyost/ProjetBBQ/archive/eleve.zip) ou [celui de l'utilitaire killeleve](https://github.com/Skyost/ProjetBBQ/archive/killeleve.zip).
