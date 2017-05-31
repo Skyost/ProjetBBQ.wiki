@@ -1,5 +1,6 @@
 # Configuration
-Veuillez ne pas modifier les fichiers de configuration pendant que les logiciels correspondants sont démarrés ou en cours d'utilisation.
+Veuillez ne pas modifier les fichiers de configuration pendant que les logiciels correspondants sont démarrés ou en cours d'utilisation.     
+Ainsi, pour quitter le logiciel élève afin de le configurer, il peut être nécessaire de faire appel à l'utilitaire "**KillEleve.exe**" (car il ne possède pas d'interface graphique à l'inverse du logiciel professeur).
 
 ## Partie professeur
 Le fichier de configuration s'appelle "settings.xml" et se situe dans le même répertoire que l’exécutable. Il respecte la norme XML (http://www.commentcamarche.net/contents/1334-structure-d-un-document-xml). Plusieurs options sont disponibles :
