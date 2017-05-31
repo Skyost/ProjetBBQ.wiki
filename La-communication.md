@@ -15,6 +15,7 @@ La requête envoyée est une chaîne de caractères de syntaxe suivante "(index 
 * **5** : extinction de l'ordinateur.
 * **6** : redémarrage de l'ordinateur.
 * **7** : déconnexion de l'ordinateur.
+
 L'UUID du client est l'identifiant unique du client généré ou défini dans le fichier de configuration XML (voir [ici](https://github.com/Skyost/ProjetBBQ/wiki/Configuration#partie-professeur)) et les paramètres varient en fonction de l'index de la demande. La version du protocole est un chiffre correspondant à la version du protocole utilisée pour communiquer entre l'élève et le professeur (il faut que celles-ci soient identiques).
 
 _L'UUID est nécessaire pour des raisons de sécurité, en effet, si n'importe quel logiciel admin pouvait demander des captures d'écran ou envoyer un message, cela poserait des problèmes de confidentialité !_
